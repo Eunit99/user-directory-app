@@ -35,12 +35,11 @@ For running on devices/emulators:
 
 ### Installation
 
-1. **Clone or create the project**
+1. **Clone the repo**: [user-directory-app](https://github.com/Eunit99/user-directory-app)
 
    If starting fresh with Expo:
 
    ```bash
-   npx create-expo-app user-directory-app -t expo-template-blank-typescript
    cd user-directory-app
    ```
 
